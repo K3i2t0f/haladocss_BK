@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="hu">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./src/style.css">
+    <script src="./src/main.js"></script>
+    <title>Sütemények</title>
+  </head>
+  <body>
+     <nav>
+      <a href="#home">Főoldal</a>
+      <a href="#menu">Kínálat</a>
+      <a href="#about">Rólunk</a>
+    </nav>
+
+    <section id="home" class="hero">
+      <h1>London café</h1>
+      <p>A legfinomabb kávék egy helyen!</p>
+    </section>
+
+    <section id="menu">
+    <h2>Különleges ajánlataink:</h2>
+      <div class="cards">
+        <div class="card">Café 1</div>
+        <div class="card">Café 2</div>
+        <div class="card">Café 3</div>
+      </div>
+    </section>
+
+    <section id="about">
+      <h2>Rólunk</h2>
+      <button onclick="toggleContent()">További információ</button>
+      <div id="extra" class="toggle">
+        <p>Minden nap a legjobb kávékat készítjük, különféle aromákkal</p>
+      </div>
+    </section>
+  </body>
+</html>
